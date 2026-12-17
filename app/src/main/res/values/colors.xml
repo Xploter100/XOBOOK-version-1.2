@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xo_paper">#F4EFE6</color>
+    <color name="xo_card">#FBF8F1</color>
+    <color name="xo_card_alt">#EBE4D6</color>
+    <color name="xo_ink">#1C1A17</color>
+    <color name="xo_ink_muted">#6B645A</color>
+    <color name="xo_accent">#C2571A</color>
+    <color name="xo_on_accent">#FFFFFF</color>
+    <color name="xo_accent_soft">#F0D9C6</color>
+    <color name="xo_divider">#D8CFBE</color>
+    <color name="xo_wood_light">#A87249</color>
+    <color name="xo_wood">#8A5A36</color>
+    <color name="xo_wood_dark">#5E3B22</color>
+    <color name="xo_shelf_back">#E9E1D1</color>
+    <color name="xo_scrim">#B3000000</color>
+    <color name="ic_launcher_background">#1C1A17</color>
+</resources>

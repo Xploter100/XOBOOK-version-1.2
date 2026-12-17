@@ -1,0 +1,113 @@
+<resources>
+    <string name="app_name">XOBOOK</string>
+    <string name="tagline">Tu biblioteca de PDF, como una estantería de verdad</string>
+
+    <!-- Onboarding -->
+    <string name="tab_register">Crear cuenta</string>
+    <string name="tab_login">Iniciar sesión</string>
+    <string name="hint_email">Correo o cuenta de Google</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_name">Tu nombre</string>
+    <string name="hint_age">Edad</string>
+    <string name="hint_username">Nombre de usuario</string>
+    <string name="btn_create_account">Crear cuenta</string>
+    <string name="btn_login">Entrar</string>
+    <string name="local_account_note">Tu cuenta se guarda en este dispositivo.</string>
+    <string name="err_fields">Completa todos los campos</string>
+    <string name="err_email">Escribe un correo válido</string>
+    <string name="err_password">La contraseña necesita al menos 6 caracteres</string>
+    <string name="err_age">Escribe una edad válida</string>
+    <string name="err_no_account">No hay una cuenta con ese correo en este dispositivo</string>
+    <string name="err_wrong_password">Contraseña incorrecta</string>
+    <string name="welcome_title">¡Bienvenido a XOBOOK, %1$s!</string>
+    <string name="welcome_msg">¿Quieres ver el tutorial rápido? Te enseñamos a elegir tu carpeta de libros, la tipografía, el diseño y cómo abrir un libro.</string>
+    <string name="btn_tutorial_yes">Sí, ver tutorial</string>
+    <string name="btn_tutorial_no">Ir a la estantería</string>
+    <string name="tutorial_title">Tutorial rápido</string>
+    <string name="tutorial_steps">1. Abre Ajustes (arriba a la derecha) y elige la carpeta donde guardas tus PDF.\n\n2. XOBOOK la revisa sola cada 5 segundos. También puedes deslizar hacia abajo en la estantería para actualizar.\n\n3. Toca un libro para sacarlo de la estantería y ver su información.\n\n4. Toca la portada para abrirlo. Desliza para pasar de página.\n\n5. Toca Aa para leer con tu tipografía (Arial, Times o Fast Sans).\n\n6. Usa lápiz, subrayador, post-it y goma. Todo se guarda solo.\n\n7. En Ajustes → Diseño elige tema, color o textura Kindle.</string>
+    <string name="btn_understood">Entendido</string>
+
+    <!-- Estantería -->
+    <string name="empty_no_folder_title">Tu estantería está vacía</string>
+    <string name="empty_no_folder_msg">Elige la carpeta donde guardas tus PDF y aparecerán aquí.</string>
+    <string name="empty_no_books_title">No encontré PDF</string>
+    <string name="empty_no_books_msg">Esta carpeta no tiene archivos PDF todavía. Se actualizará sola cuando agregues uno.</string>
+    <string name="btn_choose_folder">Elegir carpeta</string>
+    <string name="progress_fmt">Leído: %1$d%%</string>
+    <string name="tap_cover_hint">Toca la portada para abrir el libro</string>
+    <string name="synopsis_searching">Buscando información del libro…</string>
+    <string name="synopsis_none">No encontré información. Puedes escribir la tuya con «Editar info».</string>
+    <string name="btn_edit_info">Editar info</string>
+    <string name="btn_close">Cerrar</string>
+    <string name="edit_info_title">Información del libro</string>
+    <string name="edit_info_hint">Escribe una descripción…</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="cd_settings">Ajustes</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_logo">Logo de XOBOOK</string>
+    <string name="cd_cover">Portada del libro</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Configuración</string>
+    <string name="sec_account">Cuenta</string>
+    <string name="btn_logout">Cerrar sesión</string>
+    <string name="sec_import">Importación</string>
+    <string name="import_folder_none">Aún no elegiste una carpeta</string>
+    <string name="import_folder_fmt">Carpeta: %1$s</string>
+    <string name="btn_pick_folder">Seleccionar carpeta de libros</string>
+    <string name="btn_import_now">Importar ahora</string>
+    <string name="folder_linked">Carpeta vinculada correctamente</string>
+    <string name="sec_design">Diseño</string>
+    <string name="label_typography">Tipografía</string>
+    <string name="font_arial">Arial</string>
+    <string name="font_times">Times</string>
+    <string name="font_fast">Fast Sans</string>
+    <string name="bold_letters_fmt">Letras en negrita (Fast Sans): %1$d</string>
+    <string name="btn_new_sample">Otro texto</string>
+    <string name="label_theme">Tema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="label_shelf">Estantería</string>
+    <string name="shelf_soon">Estilos de estantería — próximamente. Se canjean con monedas.</string>
+    <string name="label_visual">Visual</string>
+    <string name="visual_bw">Blanco y negro (como Kindle)</string>
+    <string name="visual_grain">Textura con grano / ruido</string>
+    <string name="label_language">Idioma</string>
+    <string name="lang_es">Español</string>
+    <string name="lang_en">English</string>
+    <string name="sec_help">Ayuda al usuario</string>
+    <string name="anti_motion">Antimareo</string>
+    <string name="anti_motion_desc">Círculos suaves en los costados para leer en el carro</string>
+    <string name="label_colorblind">Daltonismo</string>
+    <string name="cb_none">Ninguno</string>
+    <string name="cb_protanopia">Protanopía</string>
+    <string name="cb_deuteranopia">Deuteranopía</string>
+    <string name="cb_tritanopia">Tritanopía</string>
+    <string name="cb_mono">Acromatopsia</string>
+    <string name="cb_intensity_fmt">Intensidad: %1$d%%</string>
+
+    <string-array name="font_samples">
+        <item>La lectura es una ventana abierta: cada página te deja asomarte a un mundo distinto sin moverte de tu sillón.</item>
+        <item>Había una vez una biblioteca tan grande que, para recorrerla entera, hacían falta toda una vida y un buen par de zapatos.</item>
+        <item>Aprender no es llenar un cesto, sino encender un fuego. Una buena frase puede quedarse contigo durante años.</item>
+        <item>El tiempo que pasas leyendo nunca se pierde: se acumula en silencio y un día te sorprende con una idea nueva.</item>
+    </string-array>
+
+    <!-- Lector -->
+    <string name="loading_book">Abriendo libro…</string>
+    <string name="err_open">No se pudo abrir este PDF. Puede estar dañado o protegido con contraseña.</string>
+    <string name="page_fmt">%1$d / %2$d</string>
+    <string name="mode_text_on">Modo texto: usa tu tipografía</string>
+    <string name="mode_original_on">Modo original: ves el PDF tal cual</string>
+    <string name="text_empty_page">Esta página no tiene texto seleccionable (puede ser una imagen). Toca «PDF» arriba para verla tal cual.</string>
+    <string name="annotations_original_only">Las anotaciones se hacen en el modo PDF</string>
+    <string name="note_title">Post-it</string>
+    <string name="note_hint">Escribe tu nota…</string>
+    <string name="cd_pen">Lápiz</string>
+    <string name="cd_highlighter">Subrayador</string>
+    <string name="cd_note">Post-it</string>
+    <string name="cd_eraser">Borrador</string>
+    <string name="cd_color">Color del lápiz</string>
+</resources>

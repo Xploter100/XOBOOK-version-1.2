@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.XOBOOK" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/xo_accent</item>
+        <item name="colorOnPrimary">@color/xo_on_accent</item>
+        <item name="colorSecondaryContainer">@color/xo_accent_soft</item>
+        <item name="colorOnSecondaryContainer">@color/xo_ink</item>
+        <item name="colorSurface">@color/xo_card</item>
+        <item name="colorOnSurface">@color/xo_ink</item>
+        <item name="colorSurfaceVariant">@color/xo_card_alt</item>
+        <item name="colorOnSurfaceVariant">@color/xo_ink_muted</item>
+        <item name="colorOutline">@color/xo_divider</item>
+        <item name="android:windowBackground">@color/xo_paper</item>
+        <item name="android:statusBarColor">@color/xo_paper</item>
+        <item name="android:navigationBarColor">@color/xo_paper</item>
+        <item name="android:windowLightStatusBar">@bool/xo_light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/xo_light_bars</item>
+    </style>
+</resources>

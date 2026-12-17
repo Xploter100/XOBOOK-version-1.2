@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">XOBOOK</string>
+    <string name="tagline">Your PDF library, like a real bookshelf</string>
+
+    <string name="tab_register">Create account</string>
+    <string name="tab_login">Log in</string>
+    <string name="hint_email">Email or Google account</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_name">Your name</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_username">Username</string>
+    <string name="btn_create_account">Create account</string>
+    <string name="btn_login">Log in</string>
+    <string name="local_account_note">Your account is stored on this device.</string>
+    <string name="err_fields">Please fill in every field</string>
+    <string name="err_email">Enter a valid email</string>
+    <string name="err_password">Password needs at least 6 characters</string>
+    <string name="err_age">Enter a valid age</string>
+    <string name="err_no_account">There is no account with that email on this device</string>
+    <string name="err_wrong_password">Wrong password</string>
+    <string name="welcome_title">Welcome to XOBOOK, %1$s!</string>
+    <string name="welcome_msg">Want a quick tutorial? We will show you how to pick your books folder, typography, design and how to open a book.</string>
+    <string name="btn_tutorial_yes">Yes, show tutorial</string>
+    <string name="btn_tutorial_no">Go to the shelf</string>
+    <string name="tutorial_title">Quick tutorial</string>
+    <string name="tutorial_steps">1. Open Settings (top right) and choose the folder where you keep your PDFs.\n\n2. XOBOOK checks it by itself every 5 seconds. You can also pull down on the shelf to refresh.\n\n3. Tap a book to take it off the shelf and see its info.\n\n4. Tap the cover to open it. Swipe to turn pages.\n\n5. Tap Aa to read with your typography (Arial, Times or Fast Sans).\n\n6. Use the pencil, highlighter, post-it and eraser. Everything is saved automatically.\n\n7. In Settings → Design choose theme, color or Kindle texture.</string>
+    <string name="btn_understood">Got it</string>
+
+    <string name="empty_no_folder_title">Your shelf is empty</string>
+    <string name="empty_no_folder_msg">Choose the folder where you keep your PDFs and they will show up here.</string>
+    <string name="empty_no_books_title">No PDFs found</string>
+    <string name="empty_no_books_msg">This folder has no PDF files yet. It will update by itself when you add one.</string>
+    <string name="btn_choose_folder">Choose folder</string>
+    <string name="progress_fmt">Read: %1$d%%</string>
+    <string name="tap_cover_hint">Tap the cover to open the book</string>
+    <string name="synopsis_searching">Looking up book info…</string>
+    <string name="synopsis_none">No info found. You can write your own with “Edit info”.</string>
+    <string name="btn_edit_info">Edit info</string>
+    <string name="btn_close">Close</string>
+    <string name="edit_info_title">Book information</string>
+    <string name="edit_info_hint">Write a description…</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_logo">XOBOOK logo</string>
+    <string name="cd_cover">Book cover</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="sec_account">Account</string>
+    <string name="btn_logout">Log out</string>
+    <string name="sec_import">Import</string>
+    <string name="import_folder_none">No folder selected yet</string>
+    <string name="import_folder_fmt">Folder: %1$s</string>
+    <string name="btn_pick_folder">Select books folder</string>
+    <string name="btn_import_now">Import now</string>
+    <string name="folder_linked">Folder linked successfully</string>
+    <string name="sec_design">Design</string>
+    <string name="label_typography">Typography</string>
+    <string name="font_arial">Arial</string>
+    <string name="font_times">Times</string>
+    <string name="font_fast">Fast Sans</string>
+    <string name="bold_letters_fmt">Bold letters (Fast Sans): %1$d</string>
+    <string name="btn_new_sample">Another text</string>
+    <string name="label_theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="label_shelf">Shelf</string>
+    <string name="shelf_soon">Shelf styles — coming soon. Redeem them with coins.</string>
+    <string name="label_visual">Visual</string>
+    <string name="visual_bw">Black and white (Kindle style)</string>
+    <string name="visual_grain">Grain / noise texture</string>
+    <string name="label_language">Language</string>
+    <string name="lang_es">Español</string>
+    <string name="lang_en">English</string>
+    <string name="sec_help">User help</string>
+    <string name="anti_motion">Motion-sickness relief</string>
+    <string name="anti_motion_desc">Soft dots on the sides for reading in a car</string>
+    <string name="label_colorblind">Color blindness</string>
+    <string name="cb_none">None</string>
+    <string name="cb_protanopia">Protanopia</string>
+    <string name="cb_deuteranopia">Deuteranopia</string>
+    <string name="cb_tritanopia">Tritanopia</string>
+    <string name="cb_mono">Achromatopsia</string>
+    <string name="cb_intensity_fmt">Intensity: %1$d%%</string>
+
+    <string-array name="font_samples">
+        <item>Reading is an open window: every page lets you look out at a different world without leaving your armchair.</item>
+        <item>Once there was a library so large that walking through it took a whole lifetime and a very good pair of shoes.</item>
+        <item>Learning is not filling a basket but lighting a fire. One good sentence can stay with you for years.</item>
+        <item>The time you spend reading is never lost: it piles up quietly and one day surprises you with a new idea.</item>
+    </string-array>
+
+    <string name="loading_book">Opening book…</string>
+    <string name="err_open">This PDF could not be opened. It may be damaged or password-protected.</string>
+    <string name="page_fmt">%1$d / %2$d</string>
+    <string name="mode_text_on">Text mode: uses your typography</string>
+    <string name="mode_original_on">Original mode: the PDF as it is</string>
+    <string name="text_empty_page">This page has no selectable text (it may be an image). Tap “PDF” above to see it as is.</string>
+    <string name="annotations_original_only">Annotations are made in PDF mode</string>
+    <string name="note_title">Post-it</string>
+    <string name="note_hint">Write your note…</string>
+    <string name="cd_pen">Pencil</string>
+    <string name="cd_highlighter">Highlighter</string>
+    <string name="cd_note">Post-it</string>
+    <string name="cd_eraser">Eraser</string>
+    <string name="cd_color">Pencil color</string>
+</resources>
